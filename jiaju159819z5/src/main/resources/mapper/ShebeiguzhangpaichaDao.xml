@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.dao.ShebeiguzhangpaichaDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.entity.ShebeiguzhangpaichaEntity" id="shebeiguzhangpaichaMap">
+        <result property="fankuibianhao" column="fankuibianhao"/>
+        <result property="shebeimingcheng" column="shebeimingcheng"/>
+        <result property="shebeileixing" column="shebeileixing"/>
+        <result property="xinghao" column="xinghao"/>
+        <result property="fankuishijian" column="fankuishijian"/>
+        <result property="guzhangpaicha" column="guzhangpaicha"/>
+        <result property="wentichuli" column="wentichuli"/>
+        <result property="shebeitupian" column="shebeitupian"/>
+        <result property="chengyuanzhanghao" column="chengyuanzhanghao"/>
+        <result property="chengyuanxingming" column="chengyuanxingming"/>
+        <result property="fangkezhanghao" column="fangkezhanghao"/>
+        <result property="fangkexingming" column="fangkexingming"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.entity.vo.ShebeiguzhangpaichaVO" >
+		SELECT * FROM shebeiguzhangpaicha  shebeiguzhangpaicha         
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.entity.vo.ShebeiguzhangpaichaVO" >
+		SELECT  shebeiguzhangpaicha.* FROM shebeiguzhangpaicha  shebeiguzhangpaicha 	
+ 		<where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.entity.view.ShebeiguzhangpaichaView" >
+
+		SELECT  shebeiguzhangpaicha.* FROM shebeiguzhangpaicha  shebeiguzhangpaicha 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.entity.view.ShebeiguzhangpaichaView" >
+		SELECT * FROM shebeiguzhangpaicha  shebeiguzhangpaicha <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

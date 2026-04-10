@@ -1,0 +1,267 @@
+package com.entity.vo;
+
+import com.entity.ShebeiguzhangpaichaEntity;
+
+import com.baomidou.mybatisplus.annotations.TableName;
+import java.util.Date;
+import org.springframework.format.annotation.DateTimeFormat;
+
+import com.fasterxml.jackson.annotation.JsonFormat;
+import java.io.Serializable;
+ 
+
+/**
+ * 设备故障排查
+ * @author 
+ * @email 
+ * @date 2026-03-19 15:57:38
+ */
+public class ShebeiguzhangpaichaVO  implements Serializable {
+	private static final long serialVersionUID = 1L;
+
+	 			
+	/**
+	 * 设备名称
+	 */
+	
+	private String shebeimingcheng;
+		
+	/**
+	 * 设备类型
+	 */
+	
+	private String shebeileixing;
+		
+	/**
+	 * 型号
+	 */
+	
+	private String xinghao;
+		
+	/**
+	 * 反馈时间
+	 */
+		
+	@JsonFormat(locale="zh", timezone="GMT+8", pattern="yyyy-MM-dd HH:mm:ss")
+	@DateTimeFormat 
+	private Date fankuishijian;
+		
+	/**
+	 * 故障排查
+	 */
+	
+	private String guzhangpaicha;
+		
+	/**
+	 * 问题处理
+	 */
+	
+	private String wentichuli;
+		
+	/**
+	 * 设备图片
+	 */
+	
+	private String shebeitupian;
+		
+	/**
+	 * 成员账号
+	 */
+	
+	private String chengyuanzhanghao;
+		
+	/**
+	 * 成员姓名
+	 */
+	
+	private String chengyuanxingming;
+		
+	/**
+	 * 访客账号
+	 */
+	
+	private String fangkezhanghao;
+		
+	/**
+	 * 访客姓名
+	 */
+	
+	private String fangkexingming;
+				
+	
+	/**
+	 * 设置：设备名称
+	 */
+	 
+	public void setShebeimingcheng(String shebeimingcheng) {
+		this.shebeimingcheng = shebeimingcheng;
+	}
+	
+	/**
+	 * 获取：设备名称
+	 */
+	public String getShebeimingcheng() {
+		return shebeimingcheng;
+	}
+				
+	
+	/**
+	 * 设置：设备类型
+	 */
+	 
+	public void setShebeileixing(String shebeileixing) {
+		this.shebeileixing = shebeileixing;
+	}
+	
+	/**
+	 * 获取：设备类型
+	 */
+	public String getShebeileixing() {
+		return shebeileixing;
+	}
+				
+	
+	/**
+	 * 设置：型号
+	 */
+	 
+	public void setXinghao(String xinghao) {
+		this.xinghao = xinghao;
+	}
+	
+	/**
+	 * 获取：型号
+	 */
+	public String getXinghao() {
+		return xinghao;
+	}
+				
+	
+	/**
+	 * 设置：反馈时间
+	 */
+	 
+	public void setFankuishijian(Date fankuishijian) {
+		this.fankuishijian = fankuishijian;
+	}
+	
+	/**
+	 * 获取：反馈时间
+	 */
+	public Date getFankuishijian() {
+		return fankuishijian;
+	}
+				
+	
+	/**
+	 * 设置：故障排查
+	 */
+	 
+	public void setGuzhangpaicha(String guzhangpaicha) {
+		this.guzhangpaicha = guzhangpaicha;
+	}
+	
+	/**
+	 * 获取：故障排查
+	 */
+	public String getGuzhangpaicha() {
+		return guzhangpaicha;
+	}
+				
+	
+	/**
+	 * 设置：问题处理
+	 */
+	 
+	public void setWentichuli(String wentichuli) {
+		this.wentichuli = wentichuli;
+	}
+	
+	/**
+	 * 获取：问题处理
+	 */
+	public String getWentichuli() {
+		return wentichuli;
+	}
+				
+	
+	/**
+	 * 设置：设备图片
+	 */
+	 
+	public void setShebeitupian(String shebeitupian) {
+		this.shebeitupian = shebeitupian;
+	}
+	
+	/**
+	 * 获取：设备图片
+	 */
+	public String getShebeitupian() {
+		return shebeitupian;
+	}
+				
+	
+	/**
+	 * 设置：成员账号
+	 */
+	 
+	public void setChengyuanzhanghao(String chengyuanzhanghao) {
+		this.chengyuanzhanghao = chengyuanzhanghao;
+	}
+	
+	/**
+	 * 获取：成员账号
+	 */
+	public String getChengyuanzhanghao() {
+		return chengyuanzhanghao;
+	}
+				
+	
+	/**
+	 * 设置：成员姓名
+	 */
+	 
+	public void setChengyuanxingming(String chengyuanxingming) {
+		this.chengyuanxingming = chengyuanxingming;
+	}
+	
+	/**
+	 * 获取：成员姓名
+	 */
+	public String getChengyuanxingming() {
+		return chengyuanxingming;
+	}
+				
+	
+	/**
+	 * 设置：访客账号
+	 */
+	 
+	public void setFangkezhanghao(String fangkezhanghao) {
+		this.fangkezhanghao = fangkezhanghao;
+	}
+	
+	/**
+	 * 获取：访客账号
+	 */
+	public String getFangkezhanghao() {
+		return fangkezhanghao;
+	}
+				
+	
+	/**
+	 * 设置：访客姓名
+	 */
+	 
+	public void setFangkexingming(String fangkexingming) {
+		this.fangkexingming = fangkexingming;
+	}
+	
+	/**
+	 * 获取：访客姓名
+	 */
+	public String getFangkexingming() {
+		return fangkexingming;
+	}
+			
+}
